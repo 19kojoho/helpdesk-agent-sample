@@ -1,0 +1,28 @@
+business_units:
+  - id: finance_ai
+    display_name: "Finance AI Platform"
+    galileo_project: "helpdesk-finance-ai"
+    log_stream: "production"
+    description: "AI tools serving the finance org"
+    color: "#1f4e79"
+
+  - id: hr_ai
+    display_name: "HR AI Platform"
+    galileo_project: "helpdesk-hr-ai"
+    log_stream: "production"
+    description: "AI tools serving the HR org"
+    color: "#5b9bd5"
+
+  - id: platform_eng
+    display_name: "Platform Engineering"
+    galileo_project: "helpdesk-platform-eng"
+    log_stream: "production"
+    description: "Internal developer tooling AI"
+    color: "#70ad47"
+
+# LLM backend. Change to swap providers.
+# Supported: openai (gpt-4o, gpt-4o-mini).
+llm_backend:
+  provider: openai
+  classifier_model: gpt-4o-mini
+  writer_model: gpt-4o
