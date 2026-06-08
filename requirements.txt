@@ -1,8 +1,8 @@
-chainlit>=2.0.0
-langgraph>=0.2.0
-langchain>=0.3.0
-langchain-openai>=0.2.0
-galileo>=1.40.0
-python-dotenv>=1.0.0
-pyyaml>=6.0
-pydantic>=2.0
+chainlit==2.11.1
+langgraph==1.2.4
+langchain==1.3.4
+langchain-openai==1.2.2
+galileo==2.3.0
+python-dotenv==1.2.2
+pyyaml==6.0.3
+pydantic==2.13.4
